@@ -1,0 +1,11 @@
+﻿{
+  "agent-finished-chime": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "play_chime.bat",
+        "timeout": 5
+      }
+    ]
+  }
+}
