@@ -127,9 +127,9 @@ def play_melody(name):
         script_dir = os.path.dirname(os.path.abspath(__file__))
         workspace_root = os.path.dirname(script_dir)
         paths_to_check = [
+            os.path.join(script_dir, "lg_washer.mp3"),
             os.path.join(workspace_root, "lg_washer.mp3"),
             os.path.abspath("lg_washer.mp3"),
-            os.path.join(script_dir, "lg_washer.mp3")
         ]
         
         mp3_path = None
